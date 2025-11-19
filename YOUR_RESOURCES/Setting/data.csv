@@ -1,0 +1,13 @@
+MyPlayerName,Horse
+KeyCode1,F
+KeyCode2,G
+KeyCode3,H
+KeyCode4,D
+KeyCode5,
+IsDefault,1
+PichWaitTime,5
+SwingButtonPositionR,(420, -173, 0)
+SwingButtonPositionL,(-420, -173, 0)
+ImageIndex,0
+UUID,db4f1ffc-35fa-4c4f-af2a-e2a45cebdb80
+AngularVelocity,2.5
